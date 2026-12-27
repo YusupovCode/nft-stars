@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NFT STARS</title>
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#090909;color:white;font-family:Arial;padding:22px}
+header{text-align:center;padding:28px}
+.logo{font-size:32px;font-weight:900;color:#e8bd65}
+.sub{color:#999;letter-spacing:3px;font-size:11px}
+.card{background:#19150f;border:1px solid #92713b;border-radius:18px;padding:22px;margin:20px 0}
+.gold{color:#e8bd65}
+h3{color:#e8bd65}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.item{background:#171717;border:1px solid #393024;border-radius:16px;padding:18px 10px;text-align:center}
+.emoji{font-size:34px}
+p{color:#aaa;font-size:12px}
+button{background:linear-gradient(90deg,#a87932,#f0d38a);border:0;border-radius:10px;padding:13px;color:#17100a;font-weight:bold;width:100%}
+footer{text-align:center;color:#777;margin:35px 0;font-size:11px}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">✦ NFT STARS</div>
+<div class="sub">TON NFT MARKETPLACE</div>
+</header>
+<div class="card">
+<small>YOUR WALLET</small>
+<h2 class="gold">0.00 TON</h2>
+<button onclick="wallet()">CONNECT WALLET</button>
+</div>
+<h3>✦ MARKETPLACE</h3>
+<div class="grid">
+<div class="item"><div class="emoji">💎</div><b>NFT Market</b><p>Buy & Sell NFT</p><button onclick="info('NFT Market')">OPEN</button></div>
+<div class="item"><div class="emoji">⏳</div><b>NFT Rental</b><p>Rent NFT</p><button onclick="info('NFT Rental')">OPEN</button></div>
+<div class="item"><div class="emoji">🎁</div><b>My Collection</b><p>Your NFTs</p><button onclick="info('Collection')">OPEN</button></div>
+<div class="item"><div class="emoji">📊</div><b>Activity</b><p>History</p><button onclick="info('Activity')">OPEN</button></div>
+</div>
+<footer>POWERED BY TON BLOCKCHAIN<br>NFT STARS © 2026</footer>
+<script>
+const tg=window.Telegram?.WebApp;
+tg?.ready();
+tg?.expand();
+function info(n){
+if(tg?.showAlert)tg.showAlert(n+' — coming soon!');
+else alert(n+' — coming soon!');
+}
+function wallet(){
+if(tg?.showAlert)tg.showAlert('TON Connect will be added soon!');
+else alert('TON Connect will be added soon!');
+}
+</script>
+</body>
+</html>
